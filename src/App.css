@@ -1,0 +1,14 @@
+body{
+    background-color: white;
+    color: black;
+    transition: 0.3s ease;
+}
+
+body.dark{
+    background-color: #111;
+    color: white;
+}
+
+body.dark nav{
+    background-color: #1f2937;
+}
